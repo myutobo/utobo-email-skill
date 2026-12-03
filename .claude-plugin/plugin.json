@@ -1,0 +1,10 @@
+{
+  "name": "utobo-email",
+  "version": "1.0.0",
+  "description": "Use the utobo Email API from Claude Code: send transactional email, manage contacts and suppression, import subscribers, enroll sequences, draft and schedule campaigns, run Lead Finder, read the inbox, and register HMAC-signed webhooks.",
+  "author": { "name": "utobo", "url": "https://utobo.com" },
+  "homepage": "https://utobo.com/email/docs",
+  "repository": "https://github.com/myutobo/utobo-email-skill",
+  "license": "MIT",
+  "keywords": ["utobo", "email", "transactional-email", "esp", "sequences", "webhooks", "contacts"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "utobo",
+  "owner": { "name": "utobo", "url": "https://utobo.com" },
+  "metadata": {
+    "description": "Official utobo plugins for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "utobo-email",
+      "source": "./",
+      "description": "Use the utobo Email API from Claude Code — send, contacts, sequences, campaigns, webhooks.",
+      "version": "1.0.0",
+      "author": { "name": "utobo", "url": "https://utobo.com" },
+      "homepage": "https://utobo.com/email/docs",
+      "license": "MIT"
+    }
+  ]
+}
